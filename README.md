@@ -1,1 +1,1 @@
-# Explainable-Cardiac-MRI-Segmentation-Framework-using-DuckNet-MAMBA-and-Attention
+# Explainable Deep Learning Framework for Automated Cardiac Structure Segmentation in Cardiac MRI
